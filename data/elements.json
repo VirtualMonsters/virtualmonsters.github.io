@@ -1,14 +1,174 @@
 {
   "elements": [
-    {
-      "index": "0",
-      "id": "null",
-      "name": "Null"
-    },
-	{
-      "index": "1",
-      "id": "lightning",
-      "name": "Lightning"
-    }
+   {
+    "index": "0",
+    "id": "null",
+    "name": "Null",
+    "image": "images/elements/null.svg",
+    "weakness": "Melee, Shadow, Cosmic"
+  },
+  {
+    "index": "1",
+    "id": "fire",
+     "name": "Fire",
+     "image": "images/elements/fire.svg",
+    "weakness": "Water, Earth, Shadow",
+    "resistance": "Fire, Ice, Nature, Magic, Metal, Insect"
+  },
+  {
+    "index": "2",
+    "id": "water",
+     "name": "Water",
+     "image": "images/elements/water.svg",
+    "weakness": "Lightning, Nature, Shadow",
+    "resistance": "Fire, Ice, Metal, Water"
+  },
+  {
+    "index": "3",
+    "id": "lightning",
+     "name": "Lightning",
+     "image": "images/elements/lightning.svg",
+    "weakness": "Earth, Shadow",
+    "resistance": "Lightning, Metal, Air"
+  },
+  {
+    "index": "4",
+    "id": "nature",
+     "name": "Nature",
+     "image": "images/elements/nature.svg",
+    "weakness": "Fire, Insect, Air, Toxic, Ice, Shadow",
+    "resistance": "Earth, Water, Lightning, Nature"
+  },
+  {
+    "index": "5",
+    "id": "ice",
+     "name": "Ice",
+     "image": "images/elements/ice.svg",
+    "weakness": "Metal, Melee, Fire, Shadow",
+    "resistance": "Ice"
+  },
+  {
+    "index": "6",
+    "id": "magic",
+     "name": "Magic",
+     "image": "images/elements/magic.svg",
+    "weakness": "Cosmic, Metal, Toxic, Shadow",
+    "resistance": "Melee, Insect, Psychic, Dark, Light"
+  },
+  {
+    "index": "7",
+    "id": "air",
+     "name": "Air",
+     "image": "images/elements/air.svg",
+    "weakness": "Lightning, Ice, Shadow",
+    "resistance": "Melee, Insect, Nature"
+  },
+  {
+    "index": "8",
+    "id": "metal",
+     "name": "Metal",
+     "image": "images/elements/metal.svg",
+    "weakness": "Melee, Fire, Earth, Shadow",
+    "resistance": "Metal, Ice, Null, Air, Insect, Psychic, Magic, Cosmic, Ice, Dragon, Nature"
+  },
+  {
+    "index": "9",
+    "id": "melee",
+     "name": "Melee",
+     "image": "images/elements/melee.svg",
+    "weakness": "Psychic, Magic, Air, Shadow",
+    "resistance": "Insect, Dark"
+  },
+  {
+    "index": "10",
+    "id": "toxic",
+     "name": "Toxic",
+     "image": "images/elements/toxic.svg",
+    "weakness": "Psychic, Earth, Shadow",
+    "resistance": "Melee, Insect, Toxic, Nature, Magic"
+  },
+  {
+    "index": "11",
+    "id": "earth",
+     "name": "Earth",
+     "image": "images/elements/earth.svg",
+    "weakness": "Water, Nature, Ice, Melee, Shadow",
+    "resistance": "Toxic, Air, Fire, Null"
+  },
+  {
+    "index": "12",
+    "id": "dark",
+     "name": "Dark",
+     "image": "images/elements/dark.svg",
+    "weakness": "Melee, Cosmic, Magic, Light, Insect, Shadow",
+    "resistance": "Undead, Dark, Psychic"
+  },
+  {
+    "index": "13",
+    "id": "light",
+     "name": "Light",
+     "image": "images/elements/light.svg",
+    "weakness": "Cosmic, Undead, Metal, Shadow",
+    "resistance": "Magic, Psychic, Dark, Toxic, Insect"
+  },
+  {
+    "index": "14",
+    "id": "cosmic",
+     "name": "Cosmic",
+     "image": "images/elements/cosmic.svg",
+    "weakness": "Metal, Dragon, Shadow",
+    "resistance": "Dark, Magic"
+  },
+  {
+    "index": "15",
+    "id": "psychic",
+     "name": "Psychic",
+     "image": "images/elements/psychic.svg",
+    "weakness": "Insect, Undead, Dark, Shadow",
+    "resistance": "Light, Magic, Psychic, Melee"
+  },
+  {
+    "index": "16",
+    "id": "undead",
+     "name": "Undead",
+     "image": "images/elements/undead.svg",
+    "weakness": "Light, Undead, Dark, Shadow",
+    "resistance": "Insect, Toxic"
+  },
+  {
+    "index": "17",
+    "id": "insect",
+     "name": "Insect",
+     "image": "images/elements/insect.svg",
+    "weakness": "Fire, Air, Shadow",
+    "resistance": "Toxic, Earth, Nature, Melee"
+  },
+  {
+    "index": "18",
+    "id": "dragon",
+     "name": "Dragon",
+     "image": "images/elements/dragon.svg",
+    "weakness": "Ice, Magic, Dragon, Shadow",
+    "resistance": "Fire, Nature, Lightning, Water"
+  },
+  {
+    "index": "19",
+    "id": "shadow",
+     "name": "Shadow",
+     "image": "images/elements/shadow.svg",
+    "resistance": "Shadow"
+  },
+  {
+    "index": "20",
+    "id": "multitype",
+     "name": "Multitype",
+     "image": "images/elements/multitype.svg"
+  },
+  {
+    "index": "21",
+    "id": "unknown",
+     "name": "Unknown",
+     "image": "images/elements/unknown.svg"
+  }
   ]
 }
