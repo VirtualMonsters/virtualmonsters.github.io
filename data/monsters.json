@@ -1,0 +1,20 @@
+{
+  "monsters": [
+    {
+      "index": "0",
+      "id": "placeholder",
+      "name": "PlaceHolder",
+      "element": "Null",
+      "image": "images/monsters/placeholder.svg",
+      "description": "This creature is not known to be discovered yet.",
+    },
+	{
+      "index": "1",
+      "id": "eletikatt",
+      "name": "Eletikatt",
+      "element": "Lightning",
+      "image": "images/monsters/eletikatt.svg",
+      "description": "An Eletikatt's fur is known to shock people when rubbed. Sometimes, its fur stood up and releases electricity when threatened.",
+    }
+  ]
+}
