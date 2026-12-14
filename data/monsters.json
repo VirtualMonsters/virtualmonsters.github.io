@@ -5,7 +5,7 @@
     "id": "placeholder",
     "name": "PlaceHolder",
 	"element": "Null",
-    "image": "images/placeholder.svg",
+    "image": "https://virtualmonsters.github.io/images/placeholder.svg",
     "description": "This creature is not known to be discovered yet."
   },
   {
@@ -13,7 +13,7 @@
       "id": "eletikatt",
       "name": "Eletikatt",
       "element": "Lightning",
-      "image": "images/eletikatt.svg",
+      "image": "https://virtualmonsters.github.io/images/eletikatt.svg",
       "description": "An Eletikatt's fur is known to shock people when rubbed. Sometimes, its fur stood up and releases electricity when threatened."
   }
   ]
